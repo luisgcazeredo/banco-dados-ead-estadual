@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="780" viewBox="0 0 1600 780">
+<rect width="1600" height="780" fill="#ffffff"/>
+<rect x="305" y="125" width="1035" height="370" rx="20" fill="#f7faff" stroke="#a8bfd8" stroke-width="2" stroke-dasharray="10 8"/>
+<text x="335" y="166" fill="#315d91" font-family="Arial, sans-serif" font-size="25" font-weight="bold">Região do provedor a definir</text>
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#486078"/></marker></defs>
+<path d="M245 363 L335 363" fill="none" stroke="#486078" stroke-width="3" marker-end="url(#arrow)"/>
+<text x="290" y="283" text-anchor="middle" fill="#13263d" font-family="Arial, sans-serif" font-size="20">HTTPS / TLS</text>
+<path d="M565 363 L690 363" fill="none" stroke="#486078" stroke-width="3" marker-end="url(#arrow)"/>
+<text x="627" y="283" text-anchor="middle" fill="#13263d" font-family="Arial, sans-serif" font-size="20">JWT e pool</text>
+<path d="M955 363 L1080 363" fill="none" stroke="#486078" stroke-width="3" marker-end="url(#arrow)"/>
+<text x="1017" y="283" text-anchor="middle" fill="#13263d" font-family="Arial, sans-serif" font-size="20">snapshot / WAL</text>
+<path d="M1320 363 L1340 363" fill="none" stroke="#486078" stroke-width="3" marker-end="url(#arrow)"/>
+<path d="M565 625 L822 410" fill="none" stroke="#486078" stroke-width="3" marker-end="url(#arrow)"/>
+<text x="690" y="558" text-anchor="middle" fill="#13263d" font-family="Arial, sans-serif" font-size="20">conexão protegida</text>
+<rect x="40" y="315" width="205" height="95" rx="12" fill="#eaf2fb" stroke="#315d91" stroke-width="3"/>
+<text x="142" y="356.0" text-anchor="middle" fill="#13263d" font-family="Arial, sans-serif" font-size="21" font-weight="bold">Alunos e</text>
+<text x="142" y="382.0" text-anchor="middle" fill="#13263d" font-family="Arial, sans-serif" font-size="21" font-weight="bold">profissionais</text>
+<rect x="335" y="315" width="230" height="95" rx="12" fill="#eaf2fb" stroke="#315d91" stroke-width="3"/>
+<text x="450" y="356.0" text-anchor="middle" fill="#13263d" font-family="Arial, sans-serif" font-size="21" font-weight="bold">API e Auth</text>
+<text x="450" y="382.0" text-anchor="middle" fill="#13263d" font-family="Arial, sans-serif" font-size="21" font-weight="bold">gerenciados</text>
+<rect x="690" y="315" width="265" height="95" rx="12" fill="#eaf2fb" stroke="#315d91" stroke-width="3"/>
+<text x="822" y="356.0" text-anchor="middle" fill="#13263d" font-family="Arial, sans-serif" font-size="21" font-weight="bold">Instância</text>
+<text x="822" y="382.0" text-anchor="middle" fill="#13263d" font-family="Arial, sans-serif" font-size="21" font-weight="bold">PostgreSQL</text>
+<rect x="1080" y="315" width="240" height="95" rx="12" fill="#eaf2fb" stroke="#315d91" stroke-width="3"/>
+<text x="1200" y="356.0" text-anchor="middle" fill="#13263d" font-family="Arial, sans-serif" font-size="21" font-weight="bold">Backup</text>
+<text x="1200" y="382.0" text-anchor="middle" fill="#13263d" font-family="Arial, sans-serif" font-size="21" font-weight="bold">gerenciado</text>
+<rect x="1340" y="315" width="220" height="95" rx="12" fill="#eaf2fb" stroke="#315d91" stroke-width="3"/>
+<text x="1450" y="356.0" text-anchor="middle" fill="#13263d" font-family="Arial, sans-serif" font-size="21" font-weight="bold">Restauração</text>
+<text x="1450" y="382.0" text-anchor="middle" fill="#13263d" font-family="Arial, sans-serif" font-size="21" font-weight="bold">isolada</text>
+<rect x="335" y="580" width="230" height="95" rx="12" fill="#eaf2fb" stroke="#315d91" stroke-width="3"/>
+<text x="450" y="634.0" text-anchor="middle" fill="#13263d" font-family="Arial, sans-serif" font-size="21" font-weight="bold">DBA autorizado</text>
+<text x="800" y="747" text-anchor="middle" fill="#486078" font-family="Arial, sans-serif" font-size="18">Topologia lógica proposta • quantidade de servidores e redes internas não verificada</text>
+</svg>

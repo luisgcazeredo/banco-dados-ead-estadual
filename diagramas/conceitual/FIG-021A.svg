@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1924" height="1244" viewBox="0 0 1924 1244">
+<rect width="1924" height="1244" fill="white"/>
+<text x="38" y="76" fill="#202020" font-family="Arial" font-size="38" font-weight="bold">Organização escolar e trajetória</text>
+<rect x="38" y="140" width="600" height="132" rx="10" fill="#f7f7f7" stroke="#999999" stroke-width="2"/>
+<text x="60" y="189" fill="#202020" font-family="Arial" font-size="26" font-weight="bold">Rede de ensino</text>
+<text x="60" y="241" fill="#444444" font-family="Arial" font-size="23">nome · sigla · UF</text>
+<rect x="662" y="140" width="600" height="132" rx="10" fill="#f7f7f7" stroke="#999999" stroke-width="2"/>
+<text x="684" y="189" fill="#202020" font-family="Arial" font-size="26" font-weight="bold">Escola</text>
+<text x="684" y="241" fill="#444444" font-family="Arial" font-size="23">código INEP · nome · município</text>
+<rect x="1286" y="140" width="600" height="132" rx="10" fill="#f7f7f7" stroke="#999999" stroke-width="2"/>
+<text x="1308" y="189" fill="#202020" font-family="Arial" font-size="26" font-weight="bold">Ano letivo</text>
+<text x="1308" y="241" fill="#444444" font-family="Arial" font-size="23">ano · situação</text>
+<rect x="38" y="296" width="600" height="132" rx="10" fill="#f7f7f7" stroke="#999999" stroke-width="2"/>
+<text x="60" y="345" fill="#202020" font-family="Arial" font-size="26" font-weight="bold">Calendário escolar</text>
+<text x="60" y="397" fill="#444444" font-family="Arial" font-size="23">período · versão · situação</text>
+<rect x="662" y="296" width="600" height="132" rx="10" fill="#f7f7f7" stroke="#999999" stroke-width="2"/>
+<text x="684" y="345" fill="#202020" font-family="Arial" font-size="26" font-weight="bold">Evento do calendário</text>
+<text x="684" y="397" fill="#444444" font-family="Arial" font-size="23">título · tipo · período</text>
+<rect x="1286" y="296" width="600" height="132" rx="10" fill="#f7f7f7" stroke="#999999" stroke-width="2"/>
+<text x="1308" y="345" fill="#202020" font-family="Arial" font-size="26" font-weight="bold">Pessoa</text>
+<text x="1308" y="397" fill="#444444" font-family="Arial" font-size="23">nome · nascimento · contatos</text>
+<rect x="38" y="452" width="600" height="132" rx="10" fill="#f7f7f7" stroke="#999999" stroke-width="2"/>
+<text x="60" y="501" fill="#202020" font-family="Arial" font-size="26" font-weight="bold">Aluno</text>
+<text x="60" y="553" fill="#444444" font-family="Arial" font-size="23">código do aluno · situação</text>
+<rect x="662" y="452" width="600" height="132" rx="10" fill="#f7f7f7" stroke="#999999" stroke-width="2"/>
+<text x="684" y="501" fill="#202020" font-family="Arial" font-size="26" font-weight="bold">Profissional</text>
+<text x="684" y="553" fill="#444444" font-family="Arial" font-size="23">registro funcional · situação</text>
+<rect x="1286" y="452" width="600" height="132" rx="10" fill="#f7f7f7" stroke="#999999" stroke-width="2"/>
+<text x="1308" y="501" fill="#202020" font-family="Arial" font-size="26" font-weight="bold">Responsável</text>
+<text x="1308" y="553" fill="#444444" font-family="Arial" font-size="23">situação</text>
+<rect x="38" y="608" width="600" height="132" rx="10" fill="#f7f7f7" stroke="#999999" stroke-width="2"/>
+<text x="60" y="657" fill="#202020" font-family="Arial" font-size="26" font-weight="bold">Responsabilidade pelo aluno</text>
+<text x="60" y="709" fill="#444444" font-family="Arial" font-size="23">parentesco · vigência · tutela legal</text>
+<rect x="662" y="608" width="600" height="132" rx="10" fill="#f7f7f7" stroke="#999999" stroke-width="2"/>
+<text x="684" y="657" fill="#202020" font-family="Arial" font-size="26" font-weight="bold">Turma</text>
+<text x="684" y="709" fill="#444444" font-family="Arial" font-size="23">nome · ano escolar · turno</text>
+<rect x="1286" y="608" width="600" height="132" rx="10" fill="#f7f7f7" stroke="#999999" stroke-width="2"/>
+<text x="1308" y="657" fill="#202020" font-family="Arial" font-size="26" font-weight="bold">Matrícula escolar</text>
+<text x="1308" y="709" fill="#444444" font-family="Arial" font-size="23">número · entrada · situação</text>
+<rect x="38" y="764" width="600" height="132" rx="10" fill="#f7f7f7" stroke="#999999" stroke-width="2"/>
+<text x="60" y="813" fill="#202020" font-family="Arial" font-size="26" font-weight="bold">Enturmação</text>
+<text x="60" y="865" fill="#444444" font-family="Arial" font-size="23">início · término · situação</text>
+<rect x="662" y="764" width="600" height="132" rx="10" fill="#f7f7f7" stroke="#999999" stroke-width="2"/>
+<text x="684" y="813" fill="#202020" font-family="Arial" font-size="26" font-weight="bold">Componente curricular</text>
+<text x="684" y="865" fill="#444444" font-family="Arial" font-size="23">código · nome · tipo</text>
+<rect x="1286" y="764" width="600" height="132" rx="10" fill="#f7f7f7" stroke="#999999" stroke-width="2"/>
+<text x="1308" y="813" fill="#202020" font-family="Arial" font-size="26" font-weight="bold">Componente da turma</text>
+<text x="1308" y="865" fill="#444444" font-family="Arial" font-size="23">carga horária · situação</text>
+<rect x="38" y="920" width="600" height="132" rx="10" fill="#f7f7f7" stroke="#999999" stroke-width="2"/>
+<text x="60" y="969" fill="#202020" font-family="Arial" font-size="26" font-weight="bold">Resultado por componente</text>
+<text x="60" y="1021" fill="#444444" font-family="Arial" font-size="23">resultado · nota · frequência final</text>
+<rect x="662" y="920" width="600" height="132" rx="10" fill="#f7f7f7" stroke="#999999" stroke-width="2"/>
+<text x="684" y="969" fill="#202020" font-family="Arial" font-size="26" font-weight="bold">Resultado anual</text>
+<text x="684" y="1021" fill="#444444" font-family="Arial" font-size="23">resultado · conclusão da etapa</text>
+<rect x="1286" y="920" width="600" height="132" rx="10" fill="#f7f7f7" stroke="#999999" stroke-width="2"/>
+<text x="1308" y="969" fill="#202020" font-family="Arial" font-size="26" font-weight="bold">Vínculo profissional</text>
+<text x="1308" y="1021" fill="#444444" font-family="Arial" font-size="23">número · tipo · vigência</text>
+<rect x="38" y="1076" width="600" height="132" rx="10" fill="#f7f7f7" stroke="#999999" stroke-width="2"/>
+<text x="60" y="1125" fill="#202020" font-family="Arial" font-size="26" font-weight="bold">Atuação docente</text>
+<text x="60" y="1177" fill="#444444" font-family="Arial" font-size="23">função · vigência</text>
+</svg>

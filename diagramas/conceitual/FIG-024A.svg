@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1924" height="620" viewBox="0 0 1924 620">
+<rect width="1924" height="620" fill="white"/>
+<text x="38" y="76" fill="#202020" font-family="Arial" font-size="38" font-weight="bold">Identidade e autorização</text>
+<rect x="38" y="140" width="600" height="132" rx="10" fill="#f7f7f7" stroke="#999999" stroke-width="2"/>
+<text x="60" y="189" fill="#202020" font-family="Arial" font-size="26" font-weight="bold">Rede de ensino</text>
+<text x="60" y="241" fill="#444444" font-family="Arial" font-size="23">nome · sigla · UF</text>
+<rect x="662" y="140" width="600" height="132" rx="10" fill="#f7f7f7" stroke="#999999" stroke-width="2"/>
+<text x="684" y="189" fill="#202020" font-family="Arial" font-size="26" font-weight="bold">Escola</text>
+<text x="684" y="241" fill="#444444" font-family="Arial" font-size="23">código INEP · nome</text>
+<rect x="1286" y="140" width="600" height="132" rx="10" fill="#f7f7f7" stroke="#999999" stroke-width="2"/>
+<text x="1308" y="189" fill="#202020" font-family="Arial" font-size="26" font-weight="bold">Pessoa</text>
+<text x="1308" y="241" fill="#444444" font-family="Arial" font-size="23">nome · contatos</text>
+<rect x="38" y="296" width="600" height="132" rx="10" fill="#f7f7f7" stroke="#999999" stroke-width="2"/>
+<text x="60" y="345" fill="#202020" font-family="Arial" font-size="26" font-weight="bold">Conta de acesso</text>
+<text x="60" y="397" fill="#444444" font-family="Arial" font-size="23">pessoa · situação</text>
+<rect x="662" y="296" width="600" height="132" rx="10" fill="#f7f7f7" stroke="#999999" stroke-width="2"/>
+<text x="684" y="345" fill="#202020" font-family="Arial" font-size="26" font-weight="bold">Papel</text>
+<text x="684" y="397" fill="#444444" font-family="Arial" font-size="23">nome · origem · escopo</text>
+<rect x="1286" y="296" width="600" height="132" rx="10" fill="#f7f7f7" stroke="#999999" stroke-width="2"/>
+<text x="1308" y="345" fill="#202020" font-family="Arial" font-size="26" font-weight="bold">Permissão</text>
+<text x="1308" y="397" fill="#444444" font-family="Arial" font-size="23">código · categoria</text>
+<rect x="38" y="452" width="600" height="132" rx="10" fill="#f7f7f7" stroke="#999999" stroke-width="2"/>
+<text x="60" y="501" fill="#202020" font-family="Arial" font-size="26" font-weight="bold">Permissão do papel</text>
+<text x="60" y="553" fill="#444444" font-family="Arial" font-size="23">vigência</text>
+<rect x="662" y="452" width="600" height="132" rx="10" fill="#f7f7f7" stroke="#999999" stroke-width="2"/>
+<text x="684" y="501" fill="#202020" font-family="Arial" font-size="26" font-weight="bold">Projeto escolar</text>
+<text x="684" y="553" fill="#444444" font-family="Arial" font-size="23">nome · período · situação</text>
+<rect x="1286" y="452" width="600" height="132" rx="10" fill="#f7f7f7" stroke="#999999" stroke-width="2"/>
+<text x="1308" y="501" fill="#202020" font-family="Arial" font-size="26" font-weight="bold">Atribuição de papel</text>
+<text x="1308" y="553" fill="#444444" font-family="Arial" font-size="23">contexto · vigência · situação</text>
+</svg>

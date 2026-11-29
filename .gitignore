@@ -1,0 +1,21 @@
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+*.p12
+*.pfx
+backup/
+backups/
+*.dump
+*.backup
+*.sqlite
+*.sqlite3
+/scripts/
+/diagramas/tema-mermaid.json
+/sql/export/manifesto.json
+/relatorio-geral/Relatorio Geral do Projeto.md
+/pacote-final/**/*.md
+/pacote-final/**/*.docx
+/pacote-final/**/anexos/
+*.mmd

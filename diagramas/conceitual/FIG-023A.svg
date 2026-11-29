@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1924" height="620" viewBox="0 0 1924 620">
+<rect width="1924" height="620" fill="white"/>
+<text x="38" y="76" fill="#202020" font-family="Arial" font-size="38" font-weight="bold">Frequência escolar</text>
+<rect x="38" y="140" width="600" height="132" rx="10" fill="#f7f7f7" stroke="#999999" stroke-width="2"/>
+<text x="60" y="189" fill="#202020" font-family="Arial" font-size="26" font-weight="bold">Componente da turma</text>
+<text x="60" y="241" fill="#444444" font-family="Arial" font-size="23">carga horária · situação</text>
+<rect x="662" y="140" width="600" height="132" rx="10" fill="#f7f7f7" stroke="#999999" stroke-width="2"/>
+<text x="684" y="189" fill="#202020" font-family="Arial" font-size="26" font-weight="bold">Aula EAD</text>
+<text x="684" y="241" fill="#444444" font-family="Arial" font-size="23">título · ordem · publicação</text>
+<rect x="1286" y="140" width="600" height="132" rx="10" fill="#f7f7f7" stroke="#999999" stroke-width="2"/>
+<text x="1308" y="189" fill="#202020" font-family="Arial" font-size="26" font-weight="bold">Aula realizada</text>
+<text x="1308" y="241" fill="#444444" font-family="Arial" font-size="23">data · horário · duração</text>
+<rect x="38" y="296" width="600" height="132" rx="10" fill="#f7f7f7" stroke="#999999" stroke-width="2"/>
+<text x="60" y="345" fill="#202020" font-family="Arial" font-size="26" font-weight="bold">Enturmação</text>
+<text x="60" y="397" fill="#444444" font-family="Arial" font-size="23">início · término · situação</text>
+<rect x="662" y="296" width="600" height="132" rx="10" fill="#f7f7f7" stroke="#999999" stroke-width="2"/>
+<text x="684" y="345" fill="#202020" font-family="Arial" font-size="26" font-weight="bold">Frequência do aluno</text>
+<text x="684" y="397" fill="#444444" font-family="Arial" font-size="23">situação · justificativa · registro</text>
+<rect x="1286" y="296" width="600" height="132" rx="10" fill="#f7f7f7" stroke="#999999" stroke-width="2"/>
+<text x="1308" y="345" fill="#202020" font-family="Arial" font-size="26" font-weight="bold">Conta de acesso</text>
+<text x="1308" y="397" fill="#444444" font-family="Arial" font-size="23">pessoa · situação</text>
+<rect x="38" y="452" width="600" height="132" rx="10" fill="#f7f7f7" stroke="#999999" stroke-width="2"/>
+<text x="60" y="501" fill="#202020" font-family="Arial" font-size="26" font-weight="bold">Alteração de frequência</text>
+<text x="60" y="553" fill="#444444" font-family="Arial" font-size="23">estado anterior · novo estado · motivo</text>
+</svg>
