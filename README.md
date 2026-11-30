@@ -6,15 +6,15 @@ O banco também contempla projetos escolares com alunos de anos distintos, conte
 
 ## Modelos e documentação
 
-O [relatório completo](pacote-final/Relatorio%20Geral%20do%20Projeto.pdf) reúne os modelos, o dicionário, o SQL, os resultados das verificações e a proposta de operação. Cada parte também está disponível em um PDF próprio:
+O [relatório completo](pacote-final/Relatorio%20Geral%20do%20Projeto%20-%20Grupo%20Alfa.pdf) reúne os modelos, o dicionário, o SQL, os resultados das verificações e a proposta de operação. Cada parte também está disponível em um PDF próprio:
 
-1. [Dicionário de dados e glossário](pacote-final/01%20-%20Dicionario%20de%20dados/01%20-%20Dicionario%20de%20Dados.pdf)
-2. [Infraestrutura e operações](pacote-final/02%20-%20Infraestrutura%20e%20operacoes/02%20-%20Infraestrutura%20e%20Operacoes.pdf)
-3. [Modelo conceitual](pacote-final/03%20-%20Modelo%20conceitual/03%20-%20Modelo%20Conceitual.pdf)
-4. [Modelo físico](pacote-final/04%20-%20Modelo%20fisico/04%20-%20Modelo%20Fisico.pdf)
-5. [Modelo lógico e normalização](pacote-final/05%20-%20Modelo%20logico/05%20-%20Modelo%20Logico.pdf)
-6. [Regras de negócio e objetos do banco](pacote-final/06%20-%20Regras%20de%20negocio%20e%20objetos/06%20-%20Regras%20e%20Objetos%20do%20Banco.pdf)
-7. [Versionamento da estrutura](pacote-final/07%20-%20Versionamento%20da%20estrutura/07%20-%20Versionamento%20da%20Estrutura.pdf)
+1. [Dicionário de dados e glossário](pacote-final/01%20-%20Dicionario%20de%20dados/01%20-%20Dicionario%20de%20Dados%20-%20Grupo%20Alfa.pdf)
+2. [Infraestrutura e operações](pacote-final/02%20-%20Infraestrutura%20e%20operacoes/02%20-%20Infraestrutura%20e%20Operacoes%20-%20Grupo%20Alfa.pdf)
+3. [Modelo conceitual](pacote-final/03%20-%20Modelo%20conceitual/03%20-%20Modelo%20Conceitual%20-%20Grupo%20Alfa.pdf)
+4. [Modelo físico](pacote-final/04%20-%20Modelo%20fisico/04%20-%20Modelo%20Fisico%20-%20Grupo%20Alfa.pdf)
+5. [Modelo lógico e normalização](pacote-final/05%20-%20Modelo%20logico/05%20-%20Modelo%20Logico%20-%20Grupo%20Alfa.pdf)
+6. [Regras de negócio e objetos do banco](pacote-final/06%20-%20Regras%20de%20negocio%20e%20objetos/06%20-%20Regras%20e%20Objetos%20do%20Banco%20-%20Grupo%20Alfa.pdf)
+7. [Versionamento da estrutura](pacote-final/07%20-%20Versionamento%20da%20estrutura/07%20-%20Versionamento%20da%20Estrutura%20-%20Grupo%20Alfa.pdf)
 
 ## Estrutura e verificações
 
